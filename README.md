@@ -2,7 +2,7 @@
 
 Protótipo mobile navegável de um aplicativo de delivery, criado a partir de uma **pesquisa com usuários** e desenvolvido com o **Figma Make** (ferramenta de IA do Figma), que gerou o app em React + TypeScript.
 
-Projeto em grupo da disciplina **Ciência, Tecnologia e Sociedade nas Engenharias** — Engenharia da Computação, Universidade Presbiteriana Mackenzie (2026).
+Projeto em grupo da disciplina **Ciência, Tecnologia e Sociedade nas Engenharias** — Engenharia da Computação, Universidade Presbiteriana Mackenzie (2026). Equipe: Enzo Bindão, Afonso Quintale, Gabriel Furlan e Felipe Costa.
 
 <p align="center">
   <img src="docs/prints/1_inicio.png" width="200" alt="Tela inicial">
@@ -87,6 +87,15 @@ docs/
 - Aplicar heurísticas de Nielsen e conceitos de IHC (hierarquia visual, affordance, feedback do sistema).
 - Escrever prompts claros e específicos para uma IA, e revisar o resultado com senso crítico em vez de aceitar a primeira versão.
 - Ler e entender o código gerado (componentes React, rotas e estado).
+
+## Equipe
+
+Projeto desenvolvido em grupo por:
+
+- **Enzo Bindão** — [GitHub](https://github.com/EnzoBindao) · [LinkedIn](https://www.linkedin.com/in/enzobindao)
+- **Afonso Quintale**
+- **Gabriel Furlan**
+- **Felipe Costa**
 
 ## Uso de inteligência artificial
 
